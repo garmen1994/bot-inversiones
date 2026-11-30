@@ -1,7 +1,7 @@
 {
   "capital_inicial": 10000,
   "capital_actual": 68.33,
-  "valor_total": 10192.21,
+  "valor_total": 10129.34,
   "semanas": [
     {
       "fecha": "2026-09-01",
@@ -3436,51 +3436,96 @@
       "valor_posiciones": 10123.88,
       "retorno_total": 1.92,
       "n_posiciones": 18,
+      "operaciones": []
+    },
+    {
+      "fecha": "2026-11-30",
+      "sp500_precio": 7359.94,
+      "circuit_breaker": {
+        "en_crisis": false,
+        "variacion_pct": 5.02,
+        "dias_ventana": 5,
+        "umbral_pct": -7.0
+      },
+      "equal_weight": {
+        "valor_total": 10129.34,
+        "capital_cash": 68.33,
+        "valor_posiciones": 10061.01,
+        "retorno_total": 1.29,
+        "n_posiciones": 18,
+        "operaciones": []
+      },
+      "scoring_weighted": {
+        "valor_total": 10025.85,
+        "capital_cash": 2570.62,
+        "valor_posiciones": 7455.23,
+        "retorno_total": 0.26,
+        "n_posiciones": 20,
+        "operaciones": []
+      },
+      "long_short": {
+        "valor_total": 10178.62,
+        "capital_cash": 863.26,
+        "valor_long": 4381.32,
+        "valor_short": 4934.04,
+        "retorno_total": 1.79,
+        "n_long": 10,
+        "n_short": 10,
+        "operaciones": [],
+        "borrow_cost_sem": 0.81
+      },
+      "valor_total": 10129.34,
+      "capital_cash": 68.33,
+      "valor_posiciones": 10061.01,
+      "retorno_total": 1.29,
+      "n_posiciones": 18,
       "operaciones": [],
       "señales": {
         "ERIC-B.ST": {
           "señal": "COMPRA",
-          "precio": 106.9,
-          "score": 90.1,
+          "precio": 106.8,
+          "score": 90.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Technology"
         },
         "ALL": {
           "señal": "COMPRA",
-          "precio": 272.51,
-          "score": 88.4,
+          "precio": 266.78,
+          "score": 88.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
+        "BMY": {
+          "señal": "COMPRA",
+          "precio": 61.35,
+          "score": 86.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Healthcare"
+        },
         "NOVN.SW": {
           "señal": "COMPRA",
-          "precio": 128.5,
+          "precio": 125.74,
           "score": 86.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Healthcare"
         },
-        "BMY": {
+        "IAG.MC": {
           "señal": "COMPRA",
-          "precio": 61.12,
+          "precio": 5.326,
           "score": 86.0,
           "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Healthcare"
-        },
-        "INFY": {
-          "señal": "COMPRA",
-          "precio": 13.07,
-          "score": 85.9,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Technology"
+          "alertas": [
+            "Altman Z peligroso (1.42)"
+          ],
+          "sector": "Industrials"
         },
         "TRV": {
           "señal": "COMPRA",
-          "precio": 407.29,
+          "precio": 403.485,
           "score": 85.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3488,37 +3533,35 @@
         },
         "CS.PA": {
           "señal": "COMPRA",
-          "precio": 45.86,
+          "precio": 45.74,
           "score": 85.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
+        "INFY": {
+          "señal": "COMPRA",
+          "precio": 12.98,
+          "score": 85.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Technology"
+        },
         "HIG": {
           "señal": "COMPRA",
-          "precio": 139.58,
-          "score": 85.7,
+          "precio": 137.47,
+          "score": 85.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
         "AFG": {
           "señal": "COMPRA",
-          "precio": 161.19,
-          "score": 84.8,
+          "precio": 159.53,
+          "score": 84.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
-        },
-        "IAG.MC": {
-          "señal": "COMPRA",
-          "precio": 5.318,
-          "score": 84.6,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.42)"
-          ],
-          "sector": "Industrials"
         },
         "HLBBF": {
           "señal": "COMPRA",
@@ -3526,29 +3569,29 @@
           "score": 84.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.73)"
+            "Altman Z peligroso (1.74)"
           ],
           "sector": "Healthcare"
         },
         "ADBE": {
           "señal": "COMPRA",
-          "precio": 234.79,
-          "score": 84.2,
+          "precio": 229.555,
+          "score": 83.9,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [],
           "sector": "Technology"
         },
         "TSM": {
           "señal": "COMPRA",
-          "precio": 353.34,
-          "score": 83.4,
+          "precio": 366.42,
+          "score": 83.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Technology"
         },
         "CINF": {
           "señal": "COMPRA",
-          "precio": 193.12,
+          "precio": 190.78,
           "score": 83.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3556,129 +3599,103 @@
         },
         "VID.MC": {
           "señal": "COMPRA",
-          "precio": 93.5,
-          "score": 82.3,
+          "precio": 92.6,
+          "score": 82.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Cyclical"
         },
         "HEN3.DE": {
           "señal": "COMPRA",
-          "precio": 88.58,
-          "score": 82.3,
+          "precio": 88.36,
+          "score": 82.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Defensive"
         },
         "ZTS": {
           "señal": "COMPRA",
-          "precio": 82.45,
-          "score": 81.6,
+          "precio": 81.88,
+          "score": 82.0,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [],
           "sector": "Healthcare"
         },
-        "USB": {
-          "señal": "COMPRA",
-          "precio": 59.29,
-          "score": 81.6,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
-        "SHEL": {
-          "señal": "COMPRA",
-          "precio": 95.47,
-          "score": 81.3,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
-        "NTES": {
-          "señal": "COMPRA",
-          "precio": 106.85,
-          "score": 81.1,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Communication Services"
-        },
         "PDD": {
           "señal": "NEUTRO",
-          "precio": 88.43,
-          "score": 81.0,
+          "precio": 87.635,
+          "score": 82.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Cyclical"
         },
-        "000660.KS": {
+        "SHEL": {
           "señal": "COMPRA",
-          "precio": null,
+          "precio": 96.24,
+          "score": 81.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Energy"
+        },
+        "RLI": {
+          "señal": "COMPRA",
+          "precio": 67.275,
+          "score": 81.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
+        "NTES": {
+          "señal": "COMPRA",
+          "precio": 105.48,
+          "score": 81.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Communication Services"
+        },
+        "USB": {
+          "señal": "COMPRA",
+          "precio": 59.04,
           "score": 80.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
+        "WRB": {
+          "señal": "COMPRA",
+          "precio": 78.445,
+          "score": 80.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
+        "AMS.MC": {
+          "señal": "COMPRA",
+          "precio": 63.12,
+          "score": 80.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Technology"
         },
         "IMB.L": {
           "señal": "COMPRA",
-          "precio": 3495.0,
+          "precio": 3559.0,
           "score": 80.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Defensive"
         },
-        "AMS.MC": {
-          "señal": "COMPRA",
-          "precio": 62.76,
-          "score": 80.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Technology"
-        },
-        "TROW": {
-          "señal": "COMPRA",
-          "precio": 106.57,
-          "score": 79.9,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
-        "REP.MC": {
-          "señal": "COMPRA",
-          "precio": 27.8,
-          "score": 79.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
-        "CMCSA": {
-          "señal": "COMPRA",
-          "precio": 26.08,
-          "score": 79.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.46)"
-          ],
-          "sector": "Communication Services"
-        },
-        "WRB": {
-          "señal": "COMPRA",
-          "precio": 79.31,
-          "score": 79.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
         "CB": {
           "señal": "COMPRA",
-          "precio": 381.02,
-          "score": 79.4,
+          "precio": 377.355,
+          "score": 79.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
         "ZURN.SW": {
           "señal": "COMPRA",
-          "precio": 649.8,
+          "precio": 652.2,
           "score": 79.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3686,81 +3703,67 @@
           ],
           "sector": "Financial Services"
         },
-        "COP": {
+        "CMCSA": {
           "señal": "COMPRA",
-          "precio": 136.8,
-          "score": 79.3,
+          "precio": 25.65,
+          "score": 79.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.46)"
+          ],
+          "sector": "Communication Services"
+        },
+        "REP.MC": {
+          "señal": "COMPRA",
+          "precio": 28.53,
+          "score": 79.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Energy"
         },
-        "MKL": {
+        "COP": {
           "señal": "COMPRA",
-          "precio": 1986.53,
-          "score": 79.1,
+          "precio": 139.01,
+          "score": 79.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Financial Services"
+          "sector": "Energy"
         },
         "BHP": {
           "señal": "COMPRA",
-          "precio": 73.66,
+          "precio": 73.73,
           "score": 79.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Basic Materials"
         },
-        "SAN.PA": {
+        "MKL": {
           "señal": "COMPRA",
-          "precio": 97.65,
-          "score": 78.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Healthcare"
-        },
-        "ULVR.L": {
-          "señal": "COMPRA",
-          "precio": 5040.0,
-          "score": 78.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Consumer Defensive"
-        },
-        "EOG": {
-          "señal": "COMPRA",
-          "precio": 148.7,
-          "score": 78.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
-        "RLI": {
-          "señal": "COMPRA",
-          "precio": 71.61,
-          "score": 78.7,
+          "precio": 1965.5551,
+          "score": 78.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
-        "CAP.PA": {
+        "EOG": {
           "señal": "COMPRA",
-          "precio": 121.75,
-          "score": 78.3,
+          "precio": 152.14,
+          "score": 78.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Technology"
+          "sector": "Energy"
         },
-        "GSK.L": {
+        "TROW": {
           "señal": "COMPRA",
-          "precio": 1942.5,
-          "score": 78.3,
+          "precio": 105.51,
+          "score": 78.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Healthcare"
+          "sector": "Financial Services"
         },
         "DBK.DE": {
           "señal": "COMPRA",
-          "precio": 30.38,
+          "precio": 30.47,
           "score": 78.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3768,7 +3771,7 @@
         },
         "NXT.L": {
           "señal": "COMPRA",
-          "precio": 15865.0,
+          "precio": 15860.0,
           "score": 77.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3776,33 +3779,49 @@
           ],
           "sector": "Consumer Cyclical"
         },
-        "GEST.MC": {
+        "ULVR.L": {
           "señal": "COMPRA",
-          "precio": 3.01,
-          "score": 77.4,
+          "precio": 4976.5,
+          "score": 77.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Consumer Cyclical"
+          "sector": "Consumer Defensive"
         },
-        "WIT": {
+        "CAP.PA": {
           "señal": "COMPRA",
-          "precio": 2.21,
-          "score": 77.4,
+          "precio": 119.5,
+          "score": 77.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Technology"
         },
+        "SHEL.L": {
+          "señal": "COMPRA",
+          "precio": 3691.5,
+          "score": 77.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Energy"
+        },
         "TGT": {
           "señal": "COMPRA",
-          "precio": 171.97,
+          "precio": 171.46,
           "score": 77.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Defensive"
         },
+        "SAN.PA": {
+          "señal": "COMPRA",
+          "precio": 97.95,
+          "score": 77.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Healthcare"
+        },
         "DG.PA": {
           "señal": "COMPRA",
-          "precio": 115.4,
+          "precio": 115.05,
           "score": 77.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3810,33 +3829,49 @@
           ],
           "sector": "Industrials"
         },
-        "SHEL.L": {
+        "GSK.L": {
           "señal": "COMPRA",
-          "precio": 3643.0,
+          "precio": 1946.0,
           "score": 77.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Energy"
+          "sector": "Healthcare"
         },
-        "BNP.PA": {
+        "WIT": {
           "señal": "COMPRA",
-          "precio": 91.92,
-          "score": 77.1,
+          "precio": 2.215,
+          "score": 77.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Financial Services"
+          "sector": "Technology"
+        },
+        "GEST.MC": {
+          "señal": "COMPRA",
+          "precio": 3.06,
+          "score": 76.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Consumer Cyclical"
         },
         "NVO": {
           "señal": "COMPRA",
-          "precio": 41.07,
-          "score": 76.7,
+          "precio": 40.7806,
+          "score": 76.8,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [],
           "sector": "Healthcare"
         },
+        "BNP.PA": {
+          "señal": "COMPRA",
+          "precio": 91.34,
+          "score": 76.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
         "MPC": {
           "señal": "COMPRA",
-          "precio": 359.8,
+          "precio": 368.065,
           "score": 76.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3844,55 +3879,55 @@
         },
         "UPS": {
           "señal": "COMPRA",
-          "precio": 112.63,
-          "score": 76.3,
+          "precio": 113.47,
+          "score": 76.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Industrials"
         },
-        "CI": {
+        "FDX": {
           "señal": "COMPRA",
-          "precio": 272.12,
-          "score": 75.8,
+          "precio": 315.535,
+          "score": 75.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Healthcare"
+          "sector": "Industrials"
         },
         "BBVA.MC": {
           "señal": "COMPRA",
-          "precio": 22.25,
-          "score": 75.8,
+          "precio": 22.15,
+          "score": 75.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
         "HDB": {
           "señal": "COMPRA",
-          "precio": 28.53,
+          "precio": 28.715,
           "score": 75.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
-        "FDX": {
+        "CI": {
           "señal": "COMPRA",
-          "precio": 311.6,
-          "score": 75.1,
+          "precio": 270.56,
+          "score": 75.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Industrials"
+          "sector": "Healthcare"
         },
         "TRI.PA": {
           "señal": "NEUTRO",
-          "precio": 124.0,
-          "score": 74.5,
+          "precio": 123.2,
+          "score": 74.7,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Consumer Cyclical"
         },
         "IBN": {
           "señal": "VIGILAR",
-          "precio": 36.29,
+          "precio": 36.615,
           "score": 74.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3900,7 +3935,7 @@
         },
         "VLO": {
           "señal": "VIGILAR",
-          "precio": 329.39,
+          "precio": 336.75,
           "score": 74.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -3908,7 +3943,7 @@
         },
         "TCEHY": {
           "señal": "VIGILAR",
-          "precio": 45.18,
+          "precio": 44.83,
           "score": 74.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3916,35 +3951,43 @@
           ],
           "sector": "Communication Services"
         },
-        "005930.KS": {
-          "señal": "VIGILAR",
-          "precio": null,
-          "score": 74.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Technology"
-        },
         "CAF.MC": {
           "señal": "VIGILAR",
           "precio": 68.0,
-          "score": 73.9,
+          "score": 74.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Altman Z peligroso (1.40)"
           ],
           "sector": "Industrials"
         },
-        "HON": {
+        "UL": {
           "señal": "VIGILAR",
-          "precio": 228.48,
-          "score": 73.7,
+          "precio": 65.21,
+          "score": 73.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Industrials"
+          "sector": "Consumer Defensive"
+        },
+        "NOVO-B.CO": {
+          "señal": "VIGILAR",
+          "precio": 280.25,
+          "score": 73.6,
+          "tipologia": "QUALITY_GROWTH",
+          "alertas": [],
+          "sector": "Healthcare"
+        },
+        "JET2.L": {
+          "señal": "NEUTRO",
+          "precio": 1245.0,
+          "score": 73.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Consumer Cyclical"
         },
         "UMC": {
           "señal": "NEUTRO",
-          "precio": 13.44,
+          "precio": 13.975,
           "score": 73.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3954,24 +3997,42 @@
           "sector": "Technology"
         },
         "DVN": {
-          "señal": "NEUTRO",
-          "precio": 42.84,
-          "score": 72.9,
+          "señal": "VIGILAR",
+          "precio": 43.845,
+          "score": 73.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Energy"
         },
-        "JET2.L": {
-          "señal": "NEUTRO",
-          "precio": 1260.0,
-          "score": 72.7,
+        "RMD": {
+          "señal": "VIGILAR",
+          "precio": 238.96,
+          "score": 73.1,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Healthcare"
+        },
+        "PSX": {
+          "señal": "VIGILAR",
+          "precio": 244.975,
+          "score": 72.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
-          "sector": "Consumer Cyclical"
+          "sector": "Energy"
+        },
+        "HON": {
+          "señal": "NEUTRO",
+          "precio": 227.08,
+          "score": 72.6,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Industrials"
         },
         "ACS.MC": {
           "señal": "NEUTRO",
-          "precio": 82.85,
+          "precio": 83.8,
           "score": 72.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -3980,45 +4041,17 @@
           ],
           "sector": "Industrials"
         },
-        "RMD": {
-          "señal": "VIGILAR",
-          "precio": 242.92,
-          "score": 72.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Healthcare"
-        },
         "XOM": {
           "señal": "VIGILAR",
-          "precio": 160.18,
-          "score": 72.1,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
-        "UL": {
-          "señal": "VIGILAR",
-          "precio": 66.42,
-          "score": 72.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Consumer Defensive"
-        },
-        "PSX": {
-          "señal": "VIGILAR",
-          "precio": 242.12,
-          "score": 71.9,
+          "precio": 162.985,
+          "score": 71.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Energy"
         },
         "GILD": {
           "señal": "VIGILAR",
-          "precio": 177.0,
+          "precio": 175.27,
           "score": 71.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4028,87 +4061,87 @@
         },
         "KSB.DE": {
           "señal": "VIGILAR",
-          "precio": 828.0,
-          "score": 71.7,
+          "precio": 832.0,
+          "score": 71.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Industrials"
         },
-        "JD": {
-          "señal": "NEUTRO",
-          "precio": 27.35,
-          "score": 71.6,
-          "tipologia": "SPECULATIVE",
-          "alertas": [],
-          "sector": "Consumer Cyclical"
-        },
-        "DTE.DE": {
-          "señal": "VIGILAR",
-          "precio": 27.32,
-          "score": 71.5,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.11)"
-          ],
-          "sector": "Communication Services"
-        },
-        "NOVO-B.CO": {
-          "señal": "VIGILAR",
-          "precio": 280.6,
-          "score": 71.3,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [],
-          "sector": "Healthcare"
-        },
-        "MC.PA": {
-          "señal": "NEUTRO",
-          "precio": 400.95,
-          "score": 70.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Consumer Cyclical"
-        },
         "BP": {
           "señal": "VIGILAR",
-          "precio": 43.25,
-          "score": 70.5,
+          "precio": 43.78,
+          "score": 71.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Altman Z peligroso (1.32)"
           ],
           "sector": "Energy"
         },
+        "DTE.DE": {
+          "señal": "VIGILAR",
+          "precio": 27.07,
+          "score": 71.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.11)"
+          ],
+          "sector": "Communication Services"
+        },
         "CSL": {
           "señal": "NEUTRO",
-          "precio": 414.41,
-          "score": 70.4,
+          "precio": 412.125,
+          "score": 70.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Industrials"
         },
+        "MC.PA": {
+          "señal": "NEUTRO",
+          "precio": 395.75,
+          "score": 70.7,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Consumer Cyclical"
+        },
+        "ISP.MI": {
+          "señal": "VIGILAR",
+          "precio": 5.696,
+          "score": 70.3,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
         "CRM": {
           "señal": "VIGILAR",
-          "precio": 198.21,
-          "score": 70.3,
+          "precio": 196.85,
+          "score": 70.2,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [],
           "sector": "Technology"
         },
-        "SONY": {
+        "000660.KS": {
           "señal": "VIGILAR",
-          "precio": 27.97,
-          "score": 70.1,
+          "precio": 1110000.0,
+          "score": 70.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.66)"
+            "Precio muy por debajo de MM200 — tendencia bajista"
           ],
           "sector": "Technology"
         },
+        "JD": {
+          "señal": "NEUTRO",
+          "precio": 26.745,
+          "score": 70.1,
+          "tipologia": "SPECULATIVE",
+          "alertas": [],
+          "sector": "Consumer Cyclical"
+        },
         "CVX": {
           "señal": "VIGILAR",
-          "precio": 212.45,
+          "precio": 213.585,
           "score": 69.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
@@ -4116,71 +4149,73 @@
         },
         "SCHW": {
           "señal": "VIGILAR",
-          "precio": 94.06,
+          "precio": 94.38,
           "score": 69.7,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
-        "VZ": {
-          "señal": "VIGILAR",
-          "precio": 47.54,
-          "score": 69.6,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.29)"
-          ],
-          "sector": "Communication Services"
-        },
-        "LOW": {
-          "señal": "NEUTRO",
-          "precio": 236.46,
-          "score": 69.3,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Consumer Cyclical"
-        },
-        "ISP.MI": {
-          "señal": "NEUTRO",
-          "precio": 5.707,
-          "score": 69.3,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
-        "ADS.DE": {
-          "señal": "VIGILAR",
-          "precio": 173.85,
-          "score": 69.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Consumer Cyclical"
-        },
-        "UCG.MI": {
-          "señal": "VIGILAR",
-          "precio": 77.0,
-          "score": 69.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
         "AZN.L": {
-          "señal": "VIGILAR",
-          "precio": 13964.0,
-          "score": 68.8,
+          "señal": "NEUTRO",
+          "precio": 13854.0,
+          "score": 69.7,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Healthcare"
         },
+        "LOW": {
+          "señal": "NEUTRO",
+          "precio": 238.485,
+          "score": 69.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Consumer Cyclical"
+        },
+        "SONY": {
+          "señal": "VIGILAR",
+          "precio": 27.82,
+          "score": 69.4,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.66)"
+          ],
+          "sector": "Technology"
+        },
+        "UCG.MI": {
+          "señal": "VIGILAR",
+          "precio": 76.24,
+          "score": 69.1,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
+        },
+        "ADS.DE": {
+          "señal": "VIGILAR",
+          "precio": 170.4,
+          "score": 69.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Consumer Cyclical"
+        },
+        "VZ": {
+          "señal": "VIGILAR",
+          "precio": 47.065,
+          "score": 68.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.29)"
+          ],
+          "sector": "Communication Services"
+        },
         "MRK": {
           "señal": "NEUTRO",
-          "precio": 141.32,
+          "precio": 141.9,
           "score": 68.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4188,59 +4223,69 @@
           ],
           "sector": "Healthcare"
         },
-        "CBOE": {
-          "señal": "VIGILAR",
-          "precio": 351.12,
-          "score": 68.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Financial Services"
-        },
         "T": {
           "señal": "NEUTRO",
           "precio": 23.21,
-          "score": 68.0,
+          "score": 68.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Altman Z peligroso (0.92)"
           ],
           "sector": "Communication Services"
         },
-        "PEP": {
+        "CL": {
           "señal": "NEUTRO",
-          "precio": 144.6,
-          "score": 67.3,
+          "precio": 98.77,
+          "score": 67.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Consumer Defensive"
         },
+        "CBOE": {
+          "señal": "VIGILAR",
+          "precio": 358.26,
+          "score": 67.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Financial Services"
+        },
         "HSBA.L": {
           "señal": "NEUTRO",
-          "precio": 1268.8,
-          "score": 67.1,
+          "precio": 1259.4,
+          "score": 66.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
+        "ET": {
+          "señal": "VIGILAR",
+          "precio": 19.1432,
+          "score": 66.5,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.29)"
+          ],
+          "sector": "Energy"
+        },
         "GRF.MC": {
           "señal": "VIGILAR",
-          "precio": 11.55,
-          "score": 67.0,
+          "precio": 11.445,
+          "score": 66.4,
           "tipologia": "SPECULATIVE",
           "alertas": [
-            "Altman Z peligroso (1.18)",
+            "Altman Z peligroso (1.17)",
             "Deuda/EBITDA elevada (5.0x)"
           ],
           "sector": "Healthcare"
         },
-        "CL": {
+        "PEP": {
           "señal": "NEUTRO",
-          "precio": 99.76,
-          "score": 66.7,
+          "precio": 142.135,
+          "score": 66.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4249,27 +4294,38 @@
         },
         "DIS": {
           "señal": "VIGILAR",
-          "precio": 127.24,
-          "score": 66.6,
+          "precio": 127.78,
+          "score": 66.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Communication Services"
         },
-        "ET": {
+        "RI.PA": {
           "señal": "VIGILAR",
-          "precio": 18.96,
-          "score": 66.3,
+          "precio": 68.92,
+          "score": 66.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.28)"
+            "Altman Z peligroso (1.64)",
+            "Deuda/EBITDA elevada (4.1x)"
+          ],
+          "sector": "Consumer Defensive"
+        },
+        "BP.L": {
+          "señal": "VIGILAR",
+          "precio": 562.4,
+          "score": 66.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.25)"
           ],
           "sector": "Energy"
         },
-        "POOL": {
+        "SAND.ST": {
           "señal": "NEUTRO",
-          "precio": 218.2,
+          "precio": 337.6,
           "score": 66.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4279,45 +4335,62 @@
         },
         "TMUS": {
           "señal": "VIGILAR",
-          "precio": 170.19,
+          "precio": 168.9,
           "score": 66.1,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
-            "Altman Z peligroso (1.49)"
+            "Altman Z peligroso (1.48)"
           ],
           "sector": "Communication Services"
         },
-        "PG": {
-          "señal": "VIGILAR",
-          "precio": 172.86,
-          "score": 66.0,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [],
-          "sector": "Consumer Defensive"
-        },
         "PFE": {
           "señal": "VIGILAR",
-          "precio": 28.52,
-          "score": 66.0,
+          "precio": 28.53,
+          "score": 66.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Healthcare"
         },
-        "RI.PA": {
+        "PG": {
           "señal": "VIGILAR",
-          "precio": 69.74,
+          "precio": 172.85,
+          "score": 66.0,
+          "tipologia": "QUALITY_GROWTH",
+          "alertas": [],
+          "sector": "Consumer Defensive"
+        },
+        "EPD": {
+          "señal": "VIGILAR",
+          "precio": 36.4073,
+          "score": 66.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Energy"
+        },
+        "VIE.PA": {
+          "señal": "VIGILAR",
+          "precio": 35.1,
+          "score": 65.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (0.88)"
+          ],
+          "sector": "Industrials"
+        },
+        "POOL": {
+          "señal": "NEUTRO",
+          "precio": 219.36,
           "score": 65.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.65)",
-            "Deuda/EBITDA elevada (4.1x)"
+            "Valoracion cara — multiples elevados"
           ],
-          "sector": "Consumer Defensive"
+          "sector": "Industrials"
         },
         "RIO": {
           "señal": "ALERTA_SALIDA",
-          "precio": 76.47,
-          "score": 65.6,
+          "precio": 77.39,
+          "score": 65.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "F-Score debil (3/9) — posible deterioro",
@@ -4326,37 +4399,9 @@
           ],
           "sector": "Basic Materials"
         },
-        "SAND.ST": {
-          "señal": "NEUTRO",
-          "precio": 334.9,
-          "score": 65.5,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Industrials"
-        },
-        "VIE.PA": {
-          "señal": "VIGILAR",
-          "precio": 34.98,
-          "score": 65.4,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (0.87)"
-          ],
-          "sector": "Industrials"
-        },
-        "HAL": {
-          "señal": "NEUTRO",
-          "precio": 32.39,
-          "score": 65.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
         "MA": {
           "señal": "VIGILAR",
-          "precio": 666.96,
+          "precio": 661.65,
           "score": 65.1,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
@@ -4364,19 +4409,55 @@
           ],
           "sector": "Financial Services"
         },
+        "HAL": {
+          "señal": "NEUTRO",
+          "precio": 32.85,
+          "score": 65.1,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Energy"
+        },
         "AON": {
           "señal": "VIGILAR",
-          "precio": 348.43,
-          "score": 64.9,
+          "precio": 342.61,
+          "score": 65.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Financial Services"
         },
-        "AAPL": {
+        "REGN": {
+          "señal": "NEUTRO",
+          "precio": 971.88,
+          "score": 65.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Healthcare"
+        },
+        "MKTX": {
+          "señal": "NEUTRO",
+          "precio": 165.62,
+          "score": 65.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Financial Services"
+        },
+        "UNH": {
           "señal": "VIGILAR",
-          "precio": 358.54,
+          "precio": 352.58,
+          "score": 64.8,
+          "tipologia": "QUALITY_GROWTH",
+          "alertas": [],
+          "sector": "Healthcare"
+        },
+        "SAP.DE": {
+          "señal": "VIGILAR",
+          "precio": 192.36,
           "score": 64.8,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
@@ -4384,65 +4465,19 @@
           ],
           "sector": "Technology"
         },
-        "UNH": {
+        "005930.KS": {
           "señal": "VIGILAR",
-          "precio": 351.41,
-          "score": 64.8,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [],
-          "sector": "Healthcare"
-        },
-        "PBA": {
-          "señal": "VIGILAR",
-          "precio": 49.57,
-          "score": 64.8,
+          "precio": 179100.0,
+          "score": 64.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.28)"
+            "Precio muy por debajo de MM200 — tendencia bajista"
           ],
-          "sector": "Energy"
-        },
-        "EPD": {
-          "señal": "VIGILAR",
-          "precio": 36.28,
-          "score": 64.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
-        },
-        "MKTX": {
-          "señal": "NEUTRO",
-          "precio": 165.49,
-          "score": 64.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Financial Services"
-        },
-        "IQV": {
-          "señal": "NEUTRO",
-          "precio": 249.39,
-          "score": 64.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Healthcare"
-        },
-        "BP.L": {
-          "señal": "VIGILAR",
-          "precio": 551.6,
-          "score": 64.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.24)"
-          ],
-          "sector": "Energy"
+          "sector": "Technology"
         },
         "KIN.BR": {
           "señal": "VIGILAR",
-          "precio": 49.9,
+          "precio": 49.7,
           "score": 64.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4450,20 +4485,10 @@
           ],
           "sector": "Communication Services"
         },
-        "QCOM": {
-          "señal": "NEUTRO",
-          "precio": 179.27,
-          "score": 64.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Technology"
-        },
-        "SAP.DE": {
+        "AAPL": {
           "señal": "VIGILAR",
-          "precio": 195.64,
-          "score": 64.0,
+          "precio": 354.41,
+          "score": 64.2,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4472,72 +4497,54 @@
         },
         "META": {
           "señal": "VIGILAR",
-          "precio": 628.96,
-          "score": 63.8,
+          "precio": 632.97,
+          "score": 64.2,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [],
           "sector": "Communication Services"
         },
         "ITX.MC": {
           "señal": "VIGILAR",
-          "precio": 58.64,
-          "score": 63.6,
+          "precio": 57.84,
+          "score": 64.1,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Consumer Cyclical"
         },
+        "PBA": {
+          "señal": "VIGILAR",
+          "precio": 49.675,
+          "score": 63.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.28)"
+          ],
+          "sector": "Energy"
+        },
         "DXCM": {
           "señal": "VIGILAR",
-          "precio": 85.15,
-          "score": 63.4,
+          "precio": 82.735,
+          "score": 63.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Healthcare"
-        },
-        "SLB": {
-          "señal": "VIGILAR",
-          "precio": 49.62,
-          "score": 63.3,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Energy"
         },
         "AXP": {
           "señal": "NEUTRO",
-          "precio": 316.4,
-          "score": 63.2,
+          "precio": 316.7,
+          "score": 63.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [],
           "sector": "Financial Services"
         },
-        "BAYN.DE": {
-          "señal": "VIGILAR",
-          "precio": 52.86,
-          "score": 63.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (0.81)"
-          ],
-          "sector": "Healthcare"
-        },
-        "V": {
-          "señal": "VIGILAR",
-          "precio": 429.56,
-          "score": 62.7,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Financial Services"
-        },
-        "MDT": {
-          "señal": "VIGILAR",
-          "precio": 95.41,
-          "score": 62.7,
+        "IQV": {
+          "señal": "NEUTRO",
+          "precio": 256.0875,
+          "score": 63.5,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4546,89 +4553,86 @@
         },
         "OXY": {
           "señal": "VIGILAR",
-          "precio": 54.17,
-          "score": 62.6,
+          "precio": 55.305,
+          "score": 63.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
-            "Altman Z peligroso (1.46)"
+            "Altman Z peligroso (1.47)"
           ],
           "sector": "Energy"
         },
-        "REGN": {
-          "señal": "NEUTRO",
-          "precio": 992.14,
-          "score": 62.2,
+        "BAYN.DE": {
+          "señal": "VIGILAR",
+          "precio": 52.58,
+          "score": 63.2,
           "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (0.81)"
+          ],
+          "sector": "Healthcare"
+        },
+        "SLB": {
+          "señal": "VIGILAR",
+          "precio": 49.675,
+          "score": 63.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Energy"
+        },
+        "V": {
+          "señal": "VIGILAR",
+          "precio": 427.98,
+          "score": 62.9,
+          "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
-          "sector": "Healthcare"
+          "sector": "Financial Services"
         },
         "BIIB": {
           "señal": "NEUTRO",
-          "precio": 264.2,
-          "score": 62.2,
+          "precio": 259.24,
+          "score": 62.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Healthcare"
         },
-        "OKE": {
+        "MDT": {
           "señal": "VIGILAR",
-          "precio": 87.74,
-          "score": 61.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Altman Z peligroso (1.58)",
-            "Deuda/EBITDA elevada (4.2x)"
-          ],
-          "sector": "Energy"
-        },
-        "GWW": {
-          "señal": "NEUTRO",
-          "precio": 1431.87,
-          "score": 61.1,
+          "precio": 94.34,
+          "score": 62.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
-          "sector": "Industrials"
+          "sector": "Healthcare"
         },
         "ADP": {
           "señal": "VIGILAR",
-          "precio": 319.43,
-          "score": 60.8,
+          "precio": 315.44,
+          "score": 61.5,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Technology"
         },
-        "CSCO": {
+        "QCOM": {
           "señal": "NEUTRO",
-          "precio": 97.04,
-          "score": 60.6,
+          "precio": 176.97,
+          "score": 61.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Technology"
-        },
-        "NVDA": {
-          "señal": "NEUTRO",
-          "precio": 150.49,
-          "score": 60.4,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [
-            "Precio muy por debajo de MM200 — tendencia bajista"
           ],
           "sector": "Technology"
         },
         "AMGN": {
           "señal": "VIGILAR",
-          "precio": 474.08,
-          "score": 60.2,
+          "precio": 468.13,
+          "score": 60.9,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4637,18 +4641,69 @@
         },
         "ROST": {
           "señal": "NEUTRO",
-          "precio": 224.21,
-          "score": 59.7,
+          "precio": 219.39,
+          "score": 60.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Consumer Cyclical"
         },
+        "GWW": {
+          "señal": "NEUTRO",
+          "precio": 1431.96,
+          "score": 60.8,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Industrials"
+        },
+        "CSCO": {
+          "señal": "NEUTRO",
+          "precio": 98.05,
+          "score": 60.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Technology"
+        },
+        "OKE": {
+          "señal": "VIGILAR",
+          "precio": 88.03,
+          "score": 60.1,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Altman Z peligroso (1.59)",
+            "Deuda/EBITDA elevada (4.2x)"
+          ],
+          "sector": "Energy"
+        },
         "BDX": {
           "señal": "VIGILAR",
-          "precio": 219.36,
-          "score": 59.5,
+          "precio": 217.41,
+          "score": 59.9,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados"
+          ],
+          "sector": "Healthcare"
+        },
+        "NVDA": {
+          "señal": "NEUTRO",
+          "precio": 151.2601,
+          "score": 59.8,
+          "tipologia": "QUALITY_GROWTH",
+          "alertas": [
+            "Precio muy por debajo de MM200 — tendencia bajista"
+          ],
+          "sector": "Technology"
+        },
+        "JNJ": {
+          "señal": "NEUTRO",
+          "precio": 272.33,
+          "score": 59.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4657,29 +4712,18 @@
         },
         "OHLA.MC": {
           "señal": "NEUTRO",
-          "precio": 0.3376,
+          "precio": 0.353,
           "score": 59.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
-            "Precio muy por debajo de MM200 — tendencia bajista",
             "Altman Z peligroso (1.39)"
           ],
           "sector": "Industrials"
         },
-        "JNJ": {
-          "señal": "NEUTRO",
-          "precio": 275.51,
-          "score": 58.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados"
-          ],
-          "sector": "Healthcare"
-        },
         "SBUX": {
           "señal": "VIGILAR",
-          "precio": 108.8,
+          "precio": 108.82,
           "score": 57.7,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
@@ -4689,7 +4733,7 @@
         },
         "MSFT": {
           "señal": "VIGILAR",
-          "precio": 492.85,
+          "precio": 490.8,
           "score": 56.8,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
@@ -4699,8 +4743,8 @@
         },
         "KMB": {
           "señal": "NEUTRO",
-          "precio": 109.11,
-          "score": 54.5,
+          "precio": 107.26,
+          "score": 53.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados"
@@ -4709,8 +4753,8 @@
         },
         "BRK-B": {
           "señal": "ALERTA_SALIDA",
-          "precio": 580.79,
-          "score": 53.0,
+          "precio": 575.995,
+          "score": 52.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4719,21 +4763,20 @@
           ],
           "sector": "Financial Services"
         },
-        "GOOGL": {
-          "señal": "NEUTRO",
-          "precio": 274.96,
-          "score": 52.9,
+        "ISRG": {
+          "señal": "VIGILAR",
+          "precio": 429.33,
+          "score": 51.4,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Precio muy por debajo de MM200 — tendencia bajista"
+            "Valoracion cara — multiples elevados"
           ],
-          "sector": "Communication Services"
+          "sector": "Healthcare"
         },
         "TRP": {
           "señal": "VIGILAR",
-          "precio": 63.38,
-          "score": 50.8,
+          "precio": 64.08,
+          "score": 50.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Altman Z peligroso (0.74)",
@@ -4741,49 +4784,37 @@
           ],
           "sector": "Energy"
         },
-        "ISRG": {
-          "señal": "VIGILAR",
-          "precio": 430.18,
-          "score": 50.6,
+        "GOOGL": {
+          "señal": "NEUTRO",
+          "precio": 291.36,
+          "score": 49.6,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
-          "sector": "Healthcare"
+          "sector": "Communication Services"
+        },
+        "BAC": {
+          "señal": "NEUTRO",
+          "precio": 48.9713,
+          "score": 48.6,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [],
+          "sector": "Financial Services"
         },
         "AMZN": {
-          "señal": "VIGILAR",
-          "precio": 254.12,
-          "score": 50.4,
+          "señal": "NEUTRO",
+          "precio": 257.35,
+          "score": 48.4,
           "tipologia": "QUALITY_GROWTH",
           "alertas": [
             "Valoracion cara — multiples elevados"
           ],
           "sector": "Consumer Cyclical"
         },
-        "BAC": {
-          "señal": "NEUTRO",
-          "precio": 49.07,
-          "score": 49.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [],
-          "sector": "Financial Services"
-        },
-        "D": {
-          "señal": "NEUTRO",
-          "precio": 67.94,
-          "score": 43.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (0.74)",
-            "Deuda/EBITDA elevada (5.5x)"
-          ],
-          "sector": "Utilities"
-        },
         "LSEG.L": {
           "señal": "NEUTRO",
-          "precio": 10470.0,
+          "precio": 10530.0,
           "score": 43.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4793,8 +4824,8 @@
         },
         "FER.MC": {
           "señal": "NEUTRO",
-          "precio": 54.88,
-          "score": 42.3,
+          "precio": 55.04,
+          "score": 42.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4802,9 +4833,21 @@
           ],
           "sector": "Industrials"
         },
+        "D": {
+          "señal": "NEUTRO",
+          "precio": 67.635,
+          "score": 42.3,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Altman Z peligroso (0.74)",
+            "Deuda/EBITDA elevada (5.5x)"
+          ],
+          "sector": "Utilities"
+        },
         "BMW.DE": {
           "señal": "NEUTRO",
-          "precio": 58.66,
+          "precio": 58.52,
           "score": 41.6,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4813,45 +4856,10 @@
           ],
           "sector": "Consumer Cyclical"
         },
-        "ES": {
-          "señal": "NEUTRO",
-          "precio": 73.02,
-          "score": 41.3,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (0.77)",
-            "Deuda/EBITDA elevada (6.1x)"
-          ],
-          "sector": "Utilities"
-        },
-        "DE": {
-          "señal": "NEUTRO",
-          "precio": 654.24,
-          "score": 40.8,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Deuda/EBITDA elevada (6.2x)"
-          ],
-          "sector": "Industrials"
-        },
-        "O": {
-          "señal": "NEUTRO",
-          "precio": 60.51,
-          "score": 40.7,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (1.06)",
-            "Deuda/EBITDA elevada (5.3x)"
-          ],
-          "sector": "Real Estate"
-        },
         "DUK": {
           "señal": "NEUTRO",
-          "precio": 131.91,
-          "score": 40.6,
+          "precio": 130.55,
+          "score": 41.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4862,20 +4870,66 @@
         },
         "AMT": {
           "señal": "NEUTRO",
-          "precio": 184.93,
-          "score": 39.1,
+          "precio": 186.995,
+          "score": 40.2,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (1.18)",
+            "Altman Z peligroso (1.19)",
             "Deuda/EBITDA elevada (6.2x)"
           ],
           "sector": "Real Estate"
         },
+        "DE": {
+          "señal": "NEUTRO",
+          "precio": 659.3549,
+          "score": 40.2,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Deuda/EBITDA elevada (6.2x)"
+          ],
+          "sector": "Industrials"
+        },
+        "ES": {
+          "señal": "NEUTRO",
+          "precio": 71.965,
+          "score": 40.1,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Altman Z peligroso (0.76)",
+            "Deuda/EBITDA elevada (6.1x)"
+          ],
+          "sector": "Utilities"
+        },
+        "O": {
+          "señal": "NEUTRO",
+          "precio": 59.98,
+          "score": 40.0,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Altman Z peligroso (1.05)",
+            "Deuda/EBITDA elevada (5.3x)"
+          ],
+          "sector": "Real Estate"
+        },
+        "ORCL": {
+          "señal": "NEUTRO",
+          "precio": 110.65,
+          "score": 37.2,
+          "tipologia": "QUALITY_GROWTH",
+          "alertas": [
+            "Precio muy por debajo de MM200 — tendencia bajista",
+            "Altman Z peligroso (1.51)"
+          ],
+          "sector": "Technology"
+        },
         "EXC": {
           "señal": "NEUTRO",
-          "precio": 46.66,
-          "score": 38.6,
+          "precio": 45.845,
+          "score": 37.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4884,32 +4938,9 @@
           ],
           "sector": "Utilities"
         },
-        "ORCL": {
-          "señal": "NEUTRO",
-          "precio": 107.13,
-          "score": 38.2,
-          "tipologia": "QUALITY_GROWTH",
-          "alertas": [
-            "Precio muy por debajo de MM200 — tendencia bajista",
-            "Altman Z peligroso (1.48)"
-          ],
-          "sector": "Technology"
-        },
-        "AEP": {
-          "señal": "NEUTRO",
-          "precio": 127.67,
-          "score": 37.2,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (0.98)",
-            "Deuda/EBITDA elevada (5.2x)"
-          ],
-          "sector": "Utilities"
-        },
         "BIDU": {
           "señal": "ALERTA_SALIDA",
-          "precio": 63.49,
+          "precio": 64.785,
           "score": 36.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4920,20 +4951,21 @@
           ],
           "sector": "Communication Services"
         },
-        "INTC": {
+        "AEP": {
           "señal": "NEUTRO",
-          "precio": 57.4,
-          "score": 36.4,
+          "precio": 126.74,
+          "score": 36.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
-            "Precio muy por debajo de MM200 — tendencia bajista"
+            "Altman Z peligroso (0.97)",
+            "Deuda/EBITDA elevada (5.2x)"
           ],
-          "sector": "Technology"
+          "sector": "Utilities"
         },
         "SAN.MC": {
           "señal": "NEUTRO",
-          "precio": 10.902,
+          "precio": 10.848,
           "score": 36.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -4941,34 +4973,33 @@
           ],
           "sector": "Financial Services"
         },
-        "WMB": {
+        "INTC": {
           "señal": "NEUTRO",
-          "precio": 67.13,
-          "score": 35.9,
+          "precio": 59.285,
+          "score": 35.7,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (1.29)",
+            "Precio muy por debajo de MM200 — tendencia bajista"
+          ],
+          "sector": "Technology"
+        },
+        "WMB": {
+          "señal": "NEUTRO",
+          "precio": 67.825,
+          "score": 35.4,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Altman Z peligroso (1.31)",
             "Deuda/EBITDA elevada (4.2x)"
           ],
           "sector": "Energy"
         },
-        "XEL": {
-          "señal": "NEUTRO",
-          "precio": 81.47,
-          "score": 34.6,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (0.98)",
-            "Deuda/EBITDA elevada (5.5x)"
-          ],
-          "sector": "Utilities"
-        },
         "DLR": {
           "señal": "NEUTRO",
-          "precio": 167.16,
-          "score": 34.6,
+          "precio": 170.0,
+          "score": 34.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4976,10 +5007,22 @@
           ],
           "sector": "Real Estate"
         },
+        "WEC": {
+          "señal": "NEUTRO",
+          "precio": 117.575,
+          "score": 33.7,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "Altman Z peligroso (1.15)",
+            "Deuda/EBITDA elevada (5.5x)"
+          ],
+          "sector": "Utilities"
+        },
         "SO": {
           "señal": "NEUTRO",
-          "precio": 95.04,
-          "score": 33.9,
+          "precio": 94.33,
+          "score": 33.4,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -4988,34 +5031,23 @@
           ],
           "sector": "Utilities"
         },
-        "WEC": {
-          "señal": "NEUTRO",
-          "precio": 119.08,
+        "XEL": {
+          "señal": "ALERTA_SALIDA",
+          "precio": 80.46,
           "score": 33.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
-            "Altman Z peligroso (1.16)",
+            "Score o F-Score en zona de deterioro — VALUE_CYCLICAL",
+            "Altman Z peligroso (0.97)",
             "Deuda/EBITDA elevada (5.5x)"
           ],
           "sector": "Utilities"
         },
         "MUFG": {
           "señal": "ALERTA_SALIDA",
-          "precio": 20.02,
-          "score": 33.0,
-          "tipologia": "VALUE_CYCLICAL",
-          "alertas": [
-            "Valoracion cara — multiples elevados",
-            "F-Score debil (2/9) — posible deterioro",
-            "Score o F-Score en zona de deterioro — VALUE_CYCLICAL"
-          ],
-          "sector": "Financial Services"
-        },
-        "JPM": {
-          "señal": "ALERTA_SALIDA",
-          "precio": 322.96,
-          "score": 32.6,
+          "precio": 20.15,
+          "score": 33.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5026,8 +5058,8 @@
         },
         "TFX": {
           "señal": "NEUTRO",
-          "precio": 168.31,
-          "score": 32.1,
+          "precio": 166.0348,
+          "score": 32.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5035,10 +5067,22 @@
           ],
           "sector": "Healthcare"
         },
+        "JPM": {
+          "señal": "ALERTA_SALIDA",
+          "precio": 325.04,
+          "score": 31.9,
+          "tipologia": "VALUE_CYCLICAL",
+          "alertas": [
+            "Valoracion cara — multiples elevados",
+            "F-Score debil (2/9) — posible deterioro",
+            "Score o F-Score en zona de deterioro — VALUE_CYCLICAL"
+          ],
+          "sector": "Financial Services"
+        },
         "SMFG": {
           "señal": "ALERTA_SALIDA",
-          "precio": 23.05,
-          "score": 31.8,
+          "precio": 23.205,
+          "score": 31.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5049,8 +5093,8 @@
         },
         "NEE": {
           "señal": "ALERTA_SALIDA",
-          "precio": 84.95,
-          "score": 31.4,
+          "precio": 84.5801,
+          "score": 31.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5062,8 +5106,8 @@
         },
         "WFC": {
           "señal": "ALERTA_SALIDA",
-          "precio": 82.28,
-          "score": 30.2,
+          "precio": 82.265,
+          "score": 30.9,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5074,8 +5118,8 @@
         },
         "PLD": {
           "señal": "ALERTA_SALIDA",
-          "precio": 126.95,
-          "score": 29.9,
+          "precio": 127.72,
+          "score": 30.0,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5086,7 +5130,7 @@
         },
         "CLNX.MC": {
           "señal": "ALERTA_SALIDA",
-          "precio": 25.6,
+          "precio": 25.57,
           "score": 28.8,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
@@ -5099,8 +5143,8 @@
         },
         "STLAM.MI": {
           "señal": "ALERTA_SALIDA",
-          "precio": 3.576,
-          "score": 27.8,
+          "precio": 3.4275,
+          "score": 28.1,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5114,8 +5158,8 @@
         },
         "EQIX": {
           "señal": "ALERTA_SALIDA",
-          "precio": 984.87,
-          "score": 26.6,
+          "precio": 1008.17,
+          "score": 27.3,
           "tipologia": "VALUE_CYCLICAL",
           "alertas": [
             "Valoracion cara — multiples elevados",
@@ -5131,13 +5175,13 @@
     "BMY": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 67.65,
-      "precio_actual": 61.12,
+      "precio_actual": 61.35,
       "capital_invertido": 500,
-      "valor_actual": 451.74,
-      "retorno_actual": -9.65,
+      "valor_actual": 453.44,
+      "retorno_actual": -9.31,
       "max_retorno": 0.65,
       "min_retorno": -13.76,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 92.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Healthcare",
@@ -5146,13 +5190,13 @@
     "ALL": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 258.885,
-      "precio_actual": 272.51,
+      "precio_actual": 266.78,
       "capital_invertido": 1000.0,
-      "valor_actual": 1052.63,
-      "retorno_actual": 5.26,
+      "valor_actual": 1030.5,
+      "retorno_actual": 3.05,
       "max_retorno": 5.26,
       "min_retorno": -13.42,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 91.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5167,7 +5211,7 @@
       "retorno_actual": 25.72,
       "max_retorno": 30.6,
       "min_retorno": -2.95,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 91.0,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Healthcare",
@@ -5176,13 +5220,13 @@
     "TRV": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 366.14,
-      "precio_actual": 407.29,
+      "precio_actual": 403.485,
       "capital_invertido": 1000,
-      "valor_actual": 1112.39,
-      "retorno_actual": 11.24,
+      "valor_actual": 1102.0,
+      "retorno_actual": 10.2,
       "max_retorno": 11.24,
       "min_retorno": -1.63,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 90.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5191,13 +5235,13 @@
     "IAG.MC": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 4.943,
-      "precio_actual": 5.318,
+      "precio_actual": 5.326,
       "capital_invertido": 500,
-      "valor_actual": 537.93,
-      "retorno_actual": 7.59,
+      "valor_actual": 538.74,
+      "retorno_actual": 7.75,
       "max_retorno": 10.94,
       "min_retorno": -3.68,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 90.7,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Industrials",
@@ -5206,13 +5250,13 @@
     "AFG": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 142.985,
-      "precio_actual": 161.19,
+      "precio_actual": 159.53,
       "capital_invertido": 500,
-      "valor_actual": 563.66,
-      "retorno_actual": 12.73,
+      "valor_actual": 557.86,
+      "retorno_actual": 11.57,
       "max_retorno": 12.87,
       "min_retorno": -3.43,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 88.4,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5221,13 +5265,13 @@
     "VID.MC": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 89.3,
-      "precio_actual": 93.5,
+      "precio_actual": 92.6,
       "capital_invertido": 500,
-      "valor_actual": 523.52,
-      "retorno_actual": 4.7,
+      "valor_actual": 518.48,
+      "retorno_actual": 3.7,
       "max_retorno": 5.15,
       "min_retorno": -4.7,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 86.9,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Consumer Cyclical",
@@ -5236,13 +5280,13 @@
     "RLI": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 63.375,
-      "precio_actual": 71.61,
+      "precio_actual": 67.275,
       "capital_invertido": 500,
-      "valor_actual": 564.97,
-      "retorno_actual": 12.99,
+      "valor_actual": 530.77,
+      "retorno_actual": 6.15,
       "max_retorno": 12.99,
       "min_retorno": -12.03,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 86.6,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5251,13 +5295,13 @@
     "TROW": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 109.505,
-      "precio_actual": 106.57,
+      "precio_actual": 105.51,
       "capital_invertido": 500,
-      "valor_actual": 486.6,
-      "retorno_actual": -2.68,
+      "valor_actual": 481.76,
+      "retorno_actual": -3.65,
       "max_retorno": 2.0,
       "min_retorno": -9.81,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 85.5,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5268,13 +5312,13 @@
     "USB": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 61.99,
-      "precio_actual": 59.29,
+      "precio_actual": 59.04,
       "capital_invertido": 500,
-      "valor_actual": 478.22,
-      "retorno_actual": -4.36,
+      "valor_actual": 476.21,
+      "retorno_actual": -4.76,
       "max_retorno": 2.48,
       "min_retorno": -9.45,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 85.4,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5283,13 +5327,13 @@
     "BP": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 43.66,
-      "precio_actual": 43.25,
+      "precio_actual": 43.78,
       "capital_invertido": 500,
-      "valor_actual": 495.3,
-      "retorno_actual": -0.94,
+      "valor_actual": 501.37,
+      "retorno_actual": 0.27,
       "max_retorno": 17.13,
       "min_retorno": -2.35,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 85.1,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Energy",
@@ -5298,13 +5342,13 @@
     "REP.MC": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 27.82,
-      "precio_actual": 27.8,
+      "precio_actual": 28.53,
       "capital_invertido": 914.15,
-      "valor_actual": 913.49,
-      "retorno_actual": -0.07,
+      "valor_actual": 937.48,
+      "retorno_actual": 2.55,
       "max_retorno": 11.04,
       "min_retorno": -0.07,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 84.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Energy",
@@ -5313,13 +5357,13 @@
     "SHEL": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 92.61,
-      "precio_actual": 95.47,
+      "precio_actual": 96.24,
       "capital_invertido": 500,
-      "valor_actual": 515.44,
-      "retorno_actual": 3.09,
+      "valor_actual": 519.6,
+      "retorno_actual": 3.92,
       "max_retorno": 16.47,
       "min_retorno": -0.3,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 84.3,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Energy",
@@ -5328,13 +5372,13 @@
     "NVO": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 46.015,
-      "precio_actual": 41.07,
+      "precio_actual": 40.7806,
       "capital_invertido": 500,
-      "valor_actual": 446.27,
-      "retorno_actual": -10.75,
+      "valor_actual": 443.12,
+      "retorno_actual": -11.38,
       "max_retorno": 4.03,
       "min_retorno": -18.58,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 84.0,
       "tipologia": "QUALITY_GROWTH",
       "sector": "Healthcare",
@@ -5343,13 +5387,13 @@
     "CINF": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 170.615,
-      "precio_actual": 193.12,
+      "precio_actual": 190.78,
       "capital_invertido": 639.2,
-      "valor_actual": 723.51,
-      "retorno_actual": 13.19,
+      "valor_actual": 714.75,
+      "retorno_actual": 11.82,
       "max_retorno": 13.19,
       "min_retorno": -5.56,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 84.0,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5358,13 +5402,13 @@
     "CB": {
       "fecha_entrada": "2026-09-01",
       "precio_compra": 340.565,
-      "precio_actual": 381.02,
+      "precio_actual": 377.355,
       "capital_invertido": 256.0,
-      "valor_actual": 286.41,
-      "retorno_actual": 11.88,
+      "valor_actual": 283.65,
+      "retorno_actual": 10.8,
       "max_retorno": 12.08,
       "min_retorno": -2.88,
-      "semanas": 12.43,
+      "semanas": 12.86,
       "score_entrada": 83.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Financial Services",
@@ -5373,13 +5417,13 @@
     "NXT.L": {
       "fecha_entrada": "2026-09-15",
       "precio_compra": 14690.0,
-      "precio_actual": 15865.0,
+      "precio_actual": 15860.0,
       "capital_invertido": 174.25,
-      "valor_actual": 188.19,
-      "retorno_actual": 8.0,
+      "valor_actual": 188.13,
+      "retorno_actual": 7.96,
       "max_retorno": 9.26,
       "min_retorno": -1.6,
-      "semanas": 10.43,
+      "semanas": 10.86,
       "score_entrada": 82.8,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Consumer Cyclical",
@@ -5388,13 +5432,13 @@
     "TGT": {
       "fecha_entrada": "2026-09-15",
       "precio_compra": 154.64,
-      "precio_actual": 171.97,
+      "precio_actual": 171.46,
       "capital_invertido": 139.4,
-      "valor_actual": 155.02,
-      "retorno_actual": 11.21,
+      "valor_actual": 154.56,
+      "retorno_actual": 10.88,
       "max_retorno": 13.23,
       "min_retorno": -4.36,
-      "semanas": 10.43,
+      "semanas": 10.86,
       "score_entrada": 81.5,
       "tipologia": "VALUE_CYCLICAL",
       "sector": "Consumer Defensive",
@@ -5402,10 +5446,10 @@
     }
   },
   "metricas": {
-    "ret_total": 1.92,
-    "cagr": 8.32,
-    "volatilidad": 11.58,
-    "sharpe": 0.49,
+    "ret_total": 1.29,
+    "cagr": 5.35,
+    "volatilidad": 11.46,
+    "sharpe": 0.25,
     "max_drawdown": -7.34,
     "n_ops_cerradas": 4,
     "win_rate": 0.0,
@@ -5413,22 +5457,22 @@
     "avg_win": 0.0,
     "avg_loss": -15.23,
     "pnl_total_eur": -308.68,
-    "sp500_ret": -4.46,
-    "alpha_vs_sp500": 6.38,
-    "semanas_activo": 48
+    "sp500_ret": -3.64,
+    "alpha_vs_sp500": 4.93,
+    "semanas_activo": 49
   },
   "equal_weight": {
     "posiciones_abiertas": {
       "BMY": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 67.65,
-        "precio_actual": 61.12,
+        "precio_actual": 61.35,
         "capital_invertido": 500,
-        "valor_actual": 451.74,
-        "retorno_actual": -9.65,
+        "valor_actual": 453.44,
+        "retorno_actual": -9.31,
         "max_retorno": 0.65,
         "min_retorno": -13.76,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 92.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare",
@@ -5437,13 +5481,13 @@
       "ALL": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 258.885,
-        "precio_actual": 272.51,
+        "precio_actual": 266.78,
         "capital_invertido": 1000.0,
-        "valor_actual": 1052.63,
-        "retorno_actual": 5.26,
+        "valor_actual": 1030.5,
+        "retorno_actual": 3.05,
         "max_retorno": 5.26,
         "min_retorno": -13.42,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5458,7 +5502,7 @@
         "retorno_actual": 25.72,
         "max_retorno": 30.6,
         "min_retorno": -2.95,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare",
@@ -5467,13 +5511,13 @@
       "TRV": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 366.14,
-        "precio_actual": 407.29,
+        "precio_actual": 403.485,
         "capital_invertido": 1000,
-        "valor_actual": 1112.39,
-        "retorno_actual": 11.24,
+        "valor_actual": 1102.0,
+        "retorno_actual": 10.2,
         "max_retorno": 11.24,
         "min_retorno": -1.63,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5482,13 +5526,13 @@
       "IAG.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 4.943,
-        "precio_actual": 5.318,
+        "precio_actual": 5.326,
         "capital_invertido": 500,
-        "valor_actual": 537.93,
-        "retorno_actual": 7.59,
+        "valor_actual": 538.74,
+        "retorno_actual": 7.75,
         "max_retorno": 10.94,
         "min_retorno": -3.68,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.7,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Industrials",
@@ -5497,13 +5541,13 @@
       "AFG": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 142.985,
-        "precio_actual": 161.19,
+        "precio_actual": 159.53,
         "capital_invertido": 500,
-        "valor_actual": 563.66,
-        "retorno_actual": 12.73,
+        "valor_actual": 557.86,
+        "retorno_actual": 11.57,
         "max_retorno": 12.87,
         "min_retorno": -3.43,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 88.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5512,13 +5556,13 @@
       "VID.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 89.3,
-        "precio_actual": 93.5,
+        "precio_actual": 92.6,
         "capital_invertido": 500,
-        "valor_actual": 523.52,
-        "retorno_actual": 4.7,
+        "valor_actual": 518.48,
+        "retorno_actual": 3.7,
         "max_retorno": 5.15,
         "min_retorno": -4.7,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Cyclical",
@@ -5527,13 +5571,13 @@
       "RLI": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 63.375,
-        "precio_actual": 71.61,
+        "precio_actual": 67.275,
         "capital_invertido": 500,
-        "valor_actual": 564.97,
-        "retorno_actual": 12.99,
+        "valor_actual": 530.77,
+        "retorno_actual": 6.15,
         "max_retorno": 12.99,
         "min_retorno": -12.03,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.6,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5542,13 +5586,13 @@
       "TROW": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 109.505,
-        "precio_actual": 106.57,
+        "precio_actual": 105.51,
         "capital_invertido": 500,
-        "valor_actual": 486.6,
-        "retorno_actual": -2.68,
+        "valor_actual": 481.76,
+        "retorno_actual": -3.65,
         "max_retorno": 2.0,
         "min_retorno": -9.81,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5559,13 +5603,13 @@
       "USB": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 61.99,
-        "precio_actual": 59.29,
+        "precio_actual": 59.04,
         "capital_invertido": 500,
-        "valor_actual": 478.22,
-        "retorno_actual": -4.36,
+        "valor_actual": 476.21,
+        "retorno_actual": -4.76,
         "max_retorno": 2.48,
         "min_retorno": -9.45,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5574,13 +5618,13 @@
       "BP": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 43.66,
-        "precio_actual": 43.25,
+        "precio_actual": 43.78,
         "capital_invertido": 500,
-        "valor_actual": 495.3,
-        "retorno_actual": -0.94,
+        "valor_actual": 501.37,
+        "retorno_actual": 0.27,
         "max_retorno": 17.13,
         "min_retorno": -2.35,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.1,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5589,13 +5633,13 @@
       "REP.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 27.82,
-        "precio_actual": 27.8,
+        "precio_actual": 28.53,
         "capital_invertido": 914.15,
-        "valor_actual": 913.49,
-        "retorno_actual": -0.07,
+        "valor_actual": 937.48,
+        "retorno_actual": 2.55,
         "max_retorno": 11.04,
         "min_retorno": -0.07,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5604,13 +5648,13 @@
       "SHEL": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 92.61,
-        "precio_actual": 95.47,
+        "precio_actual": 96.24,
         "capital_invertido": 500,
-        "valor_actual": 515.44,
-        "retorno_actual": 3.09,
+        "valor_actual": 519.6,
+        "retorno_actual": 3.92,
         "max_retorno": 16.47,
         "min_retorno": -0.3,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.3,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5619,13 +5663,13 @@
       "NVO": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 46.015,
-        "precio_actual": 41.07,
+        "precio_actual": 40.7806,
         "capital_invertido": 500,
-        "valor_actual": 446.27,
-        "retorno_actual": -10.75,
+        "valor_actual": 443.12,
+        "retorno_actual": -11.38,
         "max_retorno": 4.03,
         "min_retorno": -18.58,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.0,
         "tipologia": "QUALITY_GROWTH",
         "sector": "Healthcare",
@@ -5634,13 +5678,13 @@
       "CINF": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 170.615,
-        "precio_actual": 193.12,
+        "precio_actual": 190.78,
         "capital_invertido": 639.2,
-        "valor_actual": 723.51,
-        "retorno_actual": 13.19,
+        "valor_actual": 714.75,
+        "retorno_actual": 11.82,
         "max_retorno": 13.19,
         "min_retorno": -5.56,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5649,13 +5693,13 @@
       "CB": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 340.565,
-        "precio_actual": 381.02,
+        "precio_actual": 377.355,
         "capital_invertido": 256.0,
-        "valor_actual": 286.41,
-        "retorno_actual": 11.88,
+        "valor_actual": 283.65,
+        "retorno_actual": 10.8,
         "max_retorno": 12.08,
         "min_retorno": -2.88,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 83.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5664,13 +5708,13 @@
       "NXT.L": {
         "fecha_entrada": "2026-09-15",
         "precio_compra": 14690.0,
-        "precio_actual": 15865.0,
+        "precio_actual": 15860.0,
         "capital_invertido": 174.25,
-        "valor_actual": 188.19,
-        "retorno_actual": 8.0,
+        "valor_actual": 188.13,
+        "retorno_actual": 7.96,
         "max_retorno": 9.26,
         "min_retorno": -1.6,
-        "semanas": 10.43,
+        "semanas": 10.86,
         "score_entrada": 82.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Cyclical",
@@ -5679,13 +5723,13 @@
       "TGT": {
         "fecha_entrada": "2026-09-15",
         "precio_compra": 154.64,
-        "precio_actual": 171.97,
+        "precio_actual": 171.46,
         "capital_invertido": 139.4,
-        "valor_actual": 155.02,
-        "retorno_actual": 11.21,
+        "valor_actual": 154.56,
+        "retorno_actual": 10.88,
         "max_retorno": 13.23,
         "min_retorno": -4.36,
-        "semanas": 10.43,
+        "semanas": 10.86,
         "score_entrada": 81.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Defensive",
@@ -5693,9 +5737,9 @@
       }
     },
     "capital_actual": 68.33,
-    "valor_posiciones": 10123.88,
-    "valor_total": 10192.21,
-    "ret_total": 1.92,
+    "valor_posiciones": 10061.01,
+    "valor_total": 10129.34,
+    "ret_total": 1.29,
     "ops_semana": [],
     "longs_cooldown": {
       "DVN": "2026-11-23",
@@ -5707,13 +5751,13 @@
       "BMY": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 67.65,
-        "precio_actual": 61.12,
+        "precio_actual": 61.35,
         "capital_invertido": 473.55,
-        "valor_actual": 427.84,
-        "retorno_actual": -9.65,
+        "valor_actual": 429.45,
+        "retorno_actual": -9.31,
         "max_retorno": 0.65,
         "min_retorno": -13.76,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 92.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare",
@@ -5725,13 +5769,13 @@
       "ALL": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 258.885,
-        "precio_actual": 272.51,
+        "precio_actual": 266.78,
         "capital_invertido": 258.88,
-        "valor_actual": 272.51,
-        "retorno_actual": 5.26,
+        "valor_actual": 266.78,
+        "retorno_actual": 3.05,
         "max_retorno": 5.26,
         "min_retorno": -13.42,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5749,7 +5793,7 @@
         "retorno_actual": 25.72,
         "max_retorno": 30.6,
         "min_retorno": -2.95,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare",
@@ -5761,13 +5805,13 @@
       "TRV": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 366.14,
-        "precio_actual": 407.29,
+        "precio_actual": 403.485,
         "capital_invertido": 366.14,
-        "valor_actual": 407.29,
-        "retorno_actual": 11.24,
+        "valor_actual": 403.49,
+        "retorno_actual": 10.2,
         "max_retorno": 11.24,
         "min_retorno": -1.63,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5779,13 +5823,13 @@
       "IAG.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 4.943,
-        "precio_actual": 5.318,
+        "precio_actual": 5.326,
         "capital_invertido": 474.53,
-        "valor_actual": 510.53,
-        "retorno_actual": 7.59,
+        "valor_actual": 511.3,
+        "retorno_actual": 7.75,
         "max_retorno": 10.94,
         "min_retorno": -3.68,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.7,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Industrials",
@@ -5797,13 +5841,13 @@
       "AFG": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 142.985,
-        "precio_actual": 161.19,
+        "precio_actual": 159.53,
         "capital_invertido": 428.96,
-        "valor_actual": 483.57,
-        "retorno_actual": 12.73,
+        "valor_actual": 478.59,
+        "retorno_actual": 11.57,
         "max_retorno": 12.87,
         "min_retorno": -3.43,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 88.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5815,13 +5859,13 @@
       "VID.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 89.3,
-        "precio_actual": 93.5,
+        "precio_actual": 92.6,
         "capital_invertido": 446.5,
-        "valor_actual": 467.5,
-        "retorno_actual": 4.7,
+        "valor_actual": 463.0,
+        "retorno_actual": 3.7,
         "max_retorno": 5.15,
         "min_retorno": -4.7,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Cyclical",
@@ -5833,13 +5877,13 @@
       "RLI": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 63.375,
-        "precio_actual": 71.61,
+        "precio_actual": 67.275,
         "capital_invertido": 443.62,
-        "valor_actual": 501.27,
-        "retorno_actual": 12.99,
+        "valor_actual": 470.93,
+        "retorno_actual": 6.15,
         "max_retorno": 12.99,
         "min_retorno": -12.03,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.6,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5851,13 +5895,13 @@
       "TROW": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 109.505,
-        "precio_actual": 106.57,
+        "precio_actual": 105.51,
         "capital_invertido": 438.02,
-        "valor_actual": 426.28,
-        "retorno_actual": -2.68,
+        "valor_actual": 422.04,
+        "retorno_actual": -3.65,
         "max_retorno": 2.0,
         "min_retorno": -9.81,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5871,13 +5915,13 @@
       "USB": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 61.99,
-        "precio_actual": 59.29,
+        "precio_actual": 59.04,
         "capital_invertido": 433.93,
-        "valor_actual": 415.03,
-        "retorno_actual": -4.36,
+        "valor_actual": 413.28,
+        "retorno_actual": -4.76,
         "max_retorno": 2.48,
         "min_retorno": -9.45,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5889,13 +5933,13 @@
       "BP": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 43.66,
-        "precio_actual": 43.25,
+        "precio_actual": 43.78,
         "capital_invertido": 436.6,
-        "valor_actual": 432.5,
-        "retorno_actual": -0.94,
+        "valor_actual": 437.8,
+        "retorno_actual": 0.27,
         "max_retorno": 17.13,
         "min_retorno": -2.35,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.1,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5907,13 +5951,13 @@
       "REP.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 27.82,
-        "precio_actual": 27.8,
+        "precio_actual": 28.53,
         "capital_invertido": 445.12,
-        "valor_actual": 444.8,
-        "retorno_actual": -0.07,
+        "valor_actual": 456.48,
+        "retorno_actual": 2.55,
         "max_retorno": 11.04,
         "min_retorno": -0.07,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5925,13 +5969,13 @@
       "SHEL": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 92.61,
-        "precio_actual": 95.47,
+        "precio_actual": 96.24,
         "capital_invertido": 370.44,
-        "valor_actual": 381.88,
-        "retorno_actual": 3.09,
+        "valor_actual": 384.96,
+        "retorno_actual": 3.92,
         "max_retorno": 16.47,
         "min_retorno": -0.3,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.3,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy",
@@ -5943,13 +5987,13 @@
       "NVO": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 46.015,
-        "precio_actual": 41.07,
+        "precio_actual": 40.7806,
         "capital_invertido": 414.13,
-        "valor_actual": 369.63,
-        "retorno_actual": -10.75,
+        "valor_actual": 367.03,
+        "retorno_actual": -11.38,
         "max_retorno": 4.03,
         "min_retorno": -18.58,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.0,
         "tipologia": "QUALITY_GROWTH",
         "sector": "Healthcare",
@@ -5961,13 +6005,13 @@
       "CINF": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 170.615,
-        "precio_actual": 193.12,
+        "precio_actual": 190.78,
         "capital_invertido": 341.23,
-        "valor_actual": 386.24,
-        "retorno_actual": 13.19,
+        "valor_actual": 381.56,
+        "retorno_actual": 11.82,
         "max_retorno": 13.19,
         "min_retorno": -5.56,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 84.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5979,13 +6023,13 @@
       "CB": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 340.565,
-        "precio_actual": 381.02,
+        "precio_actual": 377.355,
         "capital_invertido": 340.56,
-        "valor_actual": 381.02,
-        "retorno_actual": 11.88,
+        "valor_actual": 377.36,
+        "retorno_actual": 10.8,
         "max_retorno": 12.08,
         "min_retorno": -2.88,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 83.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services",
@@ -5997,13 +6041,13 @@
       "TGT": {
         "fecha_entrada": "2026-09-15",
         "precio_compra": 154.64,
-        "precio_actual": 171.97,
+        "precio_actual": 171.46,
         "capital_invertido": 154.64,
-        "valor_actual": 171.97,
-        "retorno_actual": 11.21,
+        "valor_actual": 171.46,
+        "retorno_actual": 10.88,
         "max_retorno": 13.23,
         "min_retorno": -4.36,
-        "semanas": 10.43,
+        "semanas": 10.86,
         "score_entrada": 81.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Defensive",
@@ -6015,13 +6059,13 @@
       "HEN3.DE": {
         "fecha_entrada": "2026-09-22",
         "precio_compra": 75.18,
-        "precio_actual": 88.58,
+        "precio_actual": 88.36,
         "capital_invertido": 75.18,
-        "valor_actual": 88.58,
-        "retorno_actual": 17.82,
+        "valor_actual": 88.36,
+        "retorno_actual": 17.53,
         "max_retorno": 17.82,
         "min_retorno": -4.34,
-        "semanas": 9.43,
+        "semanas": 9.86,
         "score_entrada": 89.2,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Defensive",
@@ -6033,13 +6077,13 @@
       "ADBE": {
         "fecha_entrada": "2026-10-14",
         "precio_compra": 239.48,
-        "precio_actual": 234.79,
+        "precio_actual": 229.555,
         "capital_invertido": 239.48,
-        "valor_actual": 234.79,
-        "retorno_actual": -1.96,
+        "valor_actual": 229.56,
+        "retorno_actual": -4.14,
         "max_retorno": 12.97,
         "min_retorno": -7.43,
-        "semanas": 6.29,
+        "semanas": 6.71,
         "score_entrada": 85.5,
         "tipologia": "QUALITY_GROWTH",
         "sector": "Technology",
@@ -6051,13 +6095,13 @@
       "ERIC-B.ST": {
         "fecha_entrada": "2026-11-23",
         "precio_compra": 104.7,
-        "precio_actual": 106.9,
+        "precio_actual": 106.8,
         "capital_invertido": 104.7,
-        "valor_actual": 106.9,
-        "retorno_actual": 2.1,
+        "valor_actual": 106.8,
+        "retorno_actual": 2.01,
         "max_retorno": 2.1,
         "min_retorno": -1.19,
-        "semanas": 0.57,
+        "semanas": 1.0,
         "score_entrada": 89.6,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Technology",
@@ -6068,9 +6112,9 @@
       }
     },
     "capital_actual": 2570.62,
-    "valor_posiciones": 7505.13,
-    "valor_total": 10075.75,
-    "ret_total": 0.76,
+    "valor_posiciones": 7455.23,
+    "valor_total": 10025.85,
+    "ret_total": 0.26,
     "ops_semana": [],
     "longs_cooldown": {
       "DVN": "2026-11-23"
@@ -6081,15 +6125,15 @@
       "BMY": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 67.65,
-        "precio_actual": 61.12,
+        "precio_actual": 61.35,
         "capital_invertido": 500,
-        "valor_actual": 451.74,
+        "valor_actual": 453.44,
         "n_acciones": 7.390983,
         "fraccionable": true,
-        "retorno_actual": -9.65,
+        "retorno_actual": -9.31,
         "max_retorno": 0.65,
         "min_retorno": -13.76,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 92.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare"
@@ -6097,15 +6141,15 @@
       "ALL": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 258.885,
-        "precio_actual": 272.51,
+        "precio_actual": 266.78,
         "capital_invertido": 500,
-        "valor_actual": 526.31,
+        "valor_actual": 515.25,
         "n_acciones": 1.931359,
         "fraccionable": true,
-        "retorno_actual": 5.26,
+        "retorno_actual": 3.05,
         "max_retorno": 5.26,
         "min_retorno": -13.42,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services"
@@ -6121,7 +6165,7 @@
         "retorno_actual": 25.72,
         "max_retorno": 30.6,
         "min_retorno": -2.95,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 91.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Healthcare"
@@ -6129,15 +6173,15 @@
       "TRV": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 366.14,
-        "precio_actual": 407.29,
+        "precio_actual": 403.485,
         "capital_invertido": 500,
-        "valor_actual": 556.19,
+        "valor_actual": 551.0,
         "n_acciones": 1.365598,
         "fraccionable": true,
-        "retorno_actual": 11.24,
+        "retorno_actual": 10.2,
         "max_retorno": 11.24,
         "min_retorno": -1.63,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services"
@@ -6145,15 +6189,15 @@
       "IAG.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 4.943,
-        "precio_actual": 5.318,
+        "precio_actual": 5.326,
         "capital_invertido": 499.24,
-        "valor_actual": 537.12,
+        "valor_actual": 537.93,
         "n_acciones": 101,
         "fraccionable": false,
-        "retorno_actual": 7.59,
+        "retorno_actual": 7.75,
         "max_retorno": 10.94,
         "min_retorno": -3.68,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 90.7,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Industrials"
@@ -6161,15 +6205,15 @@
       "AFG": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 142.985,
-        "precio_actual": 161.19,
+        "precio_actual": 159.53,
         "capital_invertido": 500,
-        "valor_actual": 563.66,
+        "valor_actual": 557.86,
         "n_acciones": 3.49687,
         "fraccionable": true,
-        "retorno_actual": 12.73,
+        "retorno_actual": 11.57,
         "max_retorno": 12.87,
         "min_retorno": -3.43,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 88.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services"
@@ -6177,15 +6221,15 @@
       "VID.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 89.3,
-        "precio_actual": 93.5,
+        "precio_actual": 92.6,
         "capital_invertido": 357.2,
-        "valor_actual": 374.0,
+        "valor_actual": 370.4,
         "n_acciones": 4,
         "fraccionable": false,
-        "retorno_actual": 4.7,
+        "retorno_actual": 3.7,
         "max_retorno": 5.15,
         "min_retorno": -4.7,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Consumer Cyclical"
@@ -6193,15 +6237,15 @@
       "RLI": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 63.375,
-        "precio_actual": 71.61,
+        "precio_actual": 67.275,
         "capital_invertido": 285.89,
-        "valor_actual": 323.04,
+        "valor_actual": 303.48,
         "n_acciones": 4.511085,
         "fraccionable": true,
-        "retorno_actual": 12.99,
+        "retorno_actual": 6.15,
         "max_retorno": 12.99,
         "min_retorno": -12.03,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 86.6,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services"
@@ -6209,15 +6253,15 @@
       "TROW": {
         "fecha_entrada": "2026-09-01",
         "precio_compra": 109.505,
-        "precio_actual": 106.57,
+        "precio_actual": 105.51,
         "capital_invertido": 214.42,
-        "valor_actual": 208.67,
+        "valor_actual": 206.6,
         "n_acciones": 1.958061,
         "fraccionable": true,
-        "retorno_actual": -2.68,
+        "retorno_actual": -3.65,
         "max_retorno": 2.0,
         "min_retorno": -9.81,
-        "semanas": 12.43,
+        "semanas": 12.86,
         "score_entrada": 85.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Financial Services"
@@ -6225,15 +6269,15 @@
       "REP.MC": {
         "fecha_entrada": "2026-09-11",
         "precio_compra": 28.9,
-        "precio_actual": 27.8,
+        "precio_actual": 28.53,
         "capital_invertido": 260.1,
-        "valor_actual": 250.2,
+        "valor_actual": 256.77,
         "n_acciones": 9,
         "fraccionable": false,
-        "retorno_actual": -3.81,
+        "retorno_actual": -1.28,
         "max_retorno": 6.89,
         "min_retorno": -3.81,
-        "semanas": 11.0,
+        "semanas": 11.43,
         "score_entrada": 84.5,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy"
@@ -6243,18 +6287,18 @@
       "WEC": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 106.285,
-        "precio_actual": 119.08,
+        "precio_actual": 117.575,
         "capital_nominal": 531.42,
         "n_acciones": 5,
-        "valor_actual": 467.45,
-        "retorno_bruto": -12.04,
-        "retorno_neto": -16.41,
-        "retorno_actual": -16.41,
+        "valor_actual": 474.97,
+        "retorno_bruto": -10.62,
+        "retorno_neto": -15.06,
+        "retorno_actual": -15.06,
         "max_retorno": 4.03,
         "min_retorno": -16.43,
-        "borrow_acum": 2.6,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.69,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 33.1,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6262,18 +6306,18 @@
       "CLNX.MC": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 25.46,
-        "precio_actual": 25.6,
+        "precio_actual": 25.57,
         "capital_nominal": 534.66,
         "n_acciones": 21,
-        "valor_actual": 531.72,
-        "retorno_bruto": -0.55,
-        "retorno_neto": -4.9,
-        "retorno_actual": -4.9,
+        "valor_actual": 532.35,
+        "retorno_bruto": -0.43,
+        "retorno_neto": -4.85,
+        "retorno_actual": -4.85,
         "max_retorno": 11.45,
         "min_retorno": -9.6,
-        "borrow_acum": 2.61,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.7,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 34.2,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Real Estate"
@@ -6281,18 +6325,18 @@
       "XEL": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 75.765,
-        "precio_actual": 81.47,
+        "precio_actual": 80.46,
         "capital_nominal": 530.36,
         "n_acciones": 7,
-        "valor_actual": 490.42,
-        "retorno_bruto": -7.53,
-        "retorno_neto": -11.92,
-        "retorno_actual": -11.92,
+        "valor_actual": 497.49,
+        "retorno_bruto": -6.2,
+        "retorno_neto": -10.67,
+        "retorno_actual": -10.67,
         "max_retorno": 7.55,
         "min_retorno": -11.92,
-        "borrow_acum": 2.6,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.69,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 37.0,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6300,18 +6344,18 @@
       "AEP": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 122.555,
-        "precio_actual": 127.67,
+        "precio_actual": 126.74,
         "capital_nominal": 490.22,
         "n_acciones": 4,
-        "valor_actual": 469.76,
-        "retorno_bruto": -4.17,
-        "retorno_neto": -8.93,
-        "retorno_actual": -8.93,
+        "valor_actual": 473.48,
+        "retorno_bruto": -3.41,
+        "retorno_neto": -8.27,
+        "retorno_actual": -8.27,
         "max_retorno": 3.07,
         "min_retorno": -9.84,
-        "borrow_acum": 2.41,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.49,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 40.4,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6319,18 +6363,18 @@
       "SO": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 88.12,
-        "precio_actual": 95.04,
+        "precio_actual": 94.33,
         "capital_nominal": 528.72,
         "n_acciones": 6,
-        "valor_actual": 487.2,
-        "retorno_bruto": -7.85,
-        "retorno_neto": -12.27,
-        "retorno_actual": -12.27,
+        "valor_actual": 491.46,
+        "retorno_bruto": -7.05,
+        "retorno_neto": -11.57,
+        "retorno_actual": -11.57,
         "max_retorno": 5.17,
         "min_retorno": -12.43,
-        "borrow_acum": 2.58,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.67,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 40.7,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6338,18 +6382,18 @@
       "NEE": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 82.54,
-        "precio_actual": 84.95,
+        "precio_actual": 84.5801,
         "capital_nominal": 495.24,
         "n_acciones": 6,
-        "valor_actual": 480.78,
-        "retorno_bruto": -2.92,
-        "retorno_neto": -7.64,
-        "retorno_actual": -7.64,
+        "valor_actual": 483.0,
+        "retorno_bruto": -2.47,
+        "retorno_neto": -7.31,
+        "retorno_actual": -7.31,
         "max_retorno": 6.64,
         "min_retorno": -10.3,
-        "borrow_acum": 2.43,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.51,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 41.3,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6357,18 +6401,18 @@
       "DLR": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 184.49,
-        "precio_actual": 167.16,
+        "precio_actual": 170.0,
         "capital_nominal": 553.47,
         "n_acciones": 3,
-        "valor_actual": 605.46,
-        "retorno_bruto": 9.39,
-        "retorno_neto": 5.17,
-        "retorno_actual": 5.17,
+        "valor_actual": 596.94,
+        "retorno_bruto": 7.85,
+        "retorno_neto": 3.5,
+        "retorno_actual": 3.5,
         "max_retorno": 8.11,
         "min_retorno": -3.12,
-        "borrow_acum": 2.61,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.7,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 42.8,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Real Estate"
@@ -6376,18 +6420,18 @@
       "DUK": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 120.5199,
-        "precio_actual": 131.91,
+        "precio_actual": 130.55,
         "capital_nominal": 482.08,
         "n_acciones": 4,
-        "valor_actual": 436.52,
-        "retorno_bruto": -9.45,
-        "retorno_neto": -14.31,
-        "retorno_actual": -14.31,
+        "valor_actual": 441.96,
+        "retorno_bruto": -8.32,
+        "retorno_neto": -13.33,
+        "retorno_actual": -13.33,
         "max_retorno": 5.09,
         "min_retorno": -14.65,
-        "borrow_acum": 2.41,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 2.49,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 42.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Utilities"
@@ -6395,18 +6439,18 @@
       "PLD": {
         "fecha_entrada": "2026-09-01",
         "precio_entrada": 139.34,
-        "precio_actual": 126.95,
+        "precio_actual": 127.72,
         "capital_nominal": 418.02,
         "n_acciones": 3,
-        "valor_actual": 455.19,
-        "retorno_bruto": 8.89,
-        "retorno_neto": 3.28,
-        "retorno_actual": 3.28,
+        "valor_actual": 452.88,
+        "retorno_bruto": 8.34,
+        "retorno_neto": 2.55,
+        "retorno_actual": 2.55,
         "max_retorno": 7.97,
         "min_retorno": 0.0,
-        "borrow_acum": 1.92,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.43,
+        "borrow_acum": 1.99,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.86,
         "score_entrada": 42.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Real Estate"
@@ -6414,18 +6458,18 @@
       "WMB": {
         "fecha_entrada": "2026-09-02",
         "precio_entrada": 73.9684,
-        "precio_actual": 67.13,
+        "precio_actual": 67.825,
         "capital_nominal": 369.85,
         "n_acciones": 5,
-        "valor_actual": 404.04,
-        "retorno_bruto": 9.25,
-        "retorno_neto": 2.9,
-        "retorno_actual": 2.9,
+        "valor_actual": 400.57,
+        "retorno_bruto": 8.31,
+        "retorno_neto": 1.74,
+        "retorno_actual": 1.74,
         "max_retorno": 8.41,
         "min_retorno": -5.7,
-        "borrow_acum": 1.72,
-        "ultima_fecha_borrow": "2026-11-27",
-        "semanas": 12.29,
+        "borrow_acum": 1.78,
+        "ultima_fecha_borrow": "2026-11-30",
+        "semanas": 12.71,
         "score_entrada": 44.9,
         "tipologia": "VALUE_CYCLICAL",
         "sector": "Energy"
@@ -6434,22 +6478,22 @@
     "capital_long": 797.3,
     "capital_short": 65.96,
     "capital_actual": 863.26,
-    "valor_long": 4419.52,
+    "valor_long": 4381.32,
     "valor_short": 4934.04,
-    "valor_posiciones": 9353.56,
-    "valor_total": 10216.82,
-    "ret_total": 2.17,
+    "valor_posiciones": 9315.36,
+    "valor_total": 10178.62,
+    "ret_total": 1.79,
     "ops_semana": [],
-    "borrow_cost_sem": 0.27,
-    "borrow_cost_acum": 23.47,
+    "borrow_cost_sem": 0.81,
+    "borrow_cost_acum": 24.28,
     "shorts_cooldown": {}
   },
-  "ultima_actualizacion": "2026-11-27",
+  "ultima_actualizacion": "2026-11-30",
   "metricas_sw": {
-    "ret_total": 0.76,
-    "cagr": 3.22,
-    "volatilidad": 9.31,
-    "sharpe": 0.06,
+    "ret_total": 0.26,
+    "cagr": 1.05,
+    "volatilidad": 9.21,
+    "sharpe": -0.17,
     "max_drawdown": -6.37,
     "n_ops_cerradas": 4,
     "win_rate": 0.0,
@@ -6457,18 +6501,18 @@
     "avg_win": 0.0,
     "avg_loss": -15.23,
     "pnl_total_eur": -300.78,
-    "sp500_ret": -4.46,
-    "alpha_vs_sp500": 5.22,
-    "semanas_activo": 48
+    "sp500_ret": -3.64,
+    "alpha_vs_sp500": 3.9,
+    "semanas_activo": 49
   },
   "metricas_ls": {
-    "ret_total": 2.17,
-    "cagr": 9.42,
-    "volatilidad": 5.8,
-    "sharpe": 1.58,
+    "ret_total": 1.79,
+    "cagr": 7.45,
+    "volatilidad": 5.77,
+    "sharpe": 1.28,
     "max_drawdown": -3.0,
-    "beta": -0.02,
-    "borrow_total": 23.47,
+    "beta": -0.03,
+    "borrow_total": 24.28,
     "n_ops_long": 1,
     "n_ops_short": 0,
     "win_rate_long": 0.0,
@@ -6477,6 +6521,6 @@
     "avg_win_short": null,
     "avg_loss_long": -17.17,
     "avg_loss_short": null,
-    "semanas_activo": 48
+    "semanas_activo": 49
   }
 }
