@@ -1,84 +1,84 @@
 {
-  "fecha": "2026-12-08T21:35:58.111813",
+  "fecha": "2026-12-11T18:28:26.172043",
   "regimen": "RIESGO",
-  "puntos": -3,
+  "puntos": -4,
   "umbral_compra": 75,
   "alertas": [
-    "VIX elevado (21.48) — mercado en precaucion",
-    "SP500 bajo MM200 (-1.53%)",
-    "Cobre -13.69% (3M) — contraccion economica anticipada"
+    "VIX elevado (23.24) — mercado en precaucion",
+    "SP500 bajo MM200 (-3.75%)",
+    "Cobre -14.29% (3M) — contraccion economica anticipada"
   ],
   "señales": [
     {
       "indicador": "VIX",
-      "valor": 21.48,
+      "valor": 23.24,
       "estado": "precaucion",
-      "nota": "Volatilidad elevada (21.48)"
+      "nota": "Volatilidad elevada (23.24)"
     },
     {
       "indicador": "SP500 vs MM200",
-      "valor": -1.53,
+      "valor": -3.75,
       "estado": "precaucion",
-      "nota": "SP500 bajo MM200 (-1.53%)"
+      "nota": "SP500 bajo MM200 (-3.75%)"
     },
     {
       "indicador": "Eurostoxx vs MM200",
-      "valor": 0.67,
-      "estado": "neutral",
-      "nota": "Eurostoxx sobre MM200 (+0.67%)"
+      "valor": -0.93,
+      "estado": "precaucion",
+      "nota": "Eurostoxx bajo MM200 (-0.93%)"
     },
     {
       "indicador": "Curva 10Y-2Y",
-      "valor": 0.08,
+      "valor": 0.07,
       "estado": "neutral",
-      "nota": "Curva plana (0.08%) — atencion"
+      "nota": "Curva plana (0.07%) — atencion"
     },
     {
       "indicador": "T10Y",
-      "valor": 0.5,
+      "valor": 0.49,
       "estado": "favorable",
-      "nota": "Tipos bajos (0.5%) — favorece valoracion"
+      "nota": "Tipos bajos (0.49%) — favorece valoracion"
     },
     {
       "indicador": "Petroleo WTI",
-      "valor": 82.11,
+      "valor": 77.15,
       "estado": "neutral",
-      "nota": "WTI estable (-8.8% en 6M)"
+      "nota": "WTI estable (-4.46% en 6M)"
     },
     {
       "indicador": "Oro",
-      "valor": 3787.8999,
+      "valor": 3736.3999,
       "estado": "favorable",
-      "nota": "Oro cayendo (-14.05% en 3M) — apetito por riesgo"
+      "nota": "Oro cayendo (-13.76% en 3M) — apetito por riesgo"
     },
     {
       "indicador": "Cobre",
-      "valor": 5.5815,
+      "valor": 5.4585,
       "estado": "riesgo",
-      "nota": "Cobre -13.69% (3M) — contraccion economica anticipada"
+      "nota": "Cobre -14.29% (3M) — contraccion economica anticipada"
     }
   ],
   "datos": {
-    "vix": 21.48,
-    "sp500": 7258.3901,
-    "sp500_ma200": 7370.9288,
-    "sp500_vs_ma200": -1.53,
-    "sp500_mom6m": -0.12,
-    "eurostoxx": 6173.8701,
-    "eurostoxx_ma200": 6132.7597,
-    "eurostoxx_vs_ma200": 0.67,
-    "eurostoxx_mom6m": -1.34,
-    "t10y": 0.5,
+    "vix": 23.24,
+    "sp500": 7098.04,
+    "sp500_ma200": 7374.2103,
+    "sp500_vs_ma200": -3.75,
+    "sp500_mom6m": -6.04,
+    "eurostoxx": 6075.4302,
+    "eurostoxx_ma200": 6132.4267,
+    "eurostoxx_vs_ma200": -0.93,
+    "eurostoxx_mom6m": -3.46,
+    "t10y": 0.49,
     "t2y": 0.42,
-    "curva_10y_2y": 0.08,
-    "wti": 82.11,
-    "wti_mom3m": -19.88,
-    "wti_mom6m": -8.8,
-    "oro": 3787.8999,
-    "oro_mom3m": -14.05,
-    "oro_mom6m": -8.36,
-    "cobre": 5.5815,
-    "cobre_mom3m": -13.69,
-    "cobre_mom6m": -10.68
+    "curva_10y_2y": 0.07,
+    "wti": 77.15,
+    "wti_mom3m": -27.1,
+    "wti_mom6m": -4.46,
+    "oro": 3736.3999,
+    "oro_mom3m": -13.76,
+    "oro_mom6m": -14.13,
+    "cobre": 5.4585,
+    "cobre_mom3m": -14.29,
+    "cobre_mom6m": -15.8
   }
 }
