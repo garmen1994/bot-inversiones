@@ -1,30 +1,30 @@
 {
-  "fecha": "2026-12-19T12:34:54.440621",
+  "fecha": "2026-12-21T17:48:59.114568",
   "regimen": "RIESGO",
   "puntos": -2,
   "umbral_compra": 75,
   "alertas": [
-    "SP500 bajo MM200 (-1.06%)",
-    "Cobre -20.36% (3M) — contraccion economica anticipada"
+    "SP500 bajo MM200 (-0.73%)",
+    "Cobre -18.01% (3M) — contraccion economica anticipada"
   ],
   "señales": [
     {
       "indicador": "VIX",
-      "valor": 17.39,
+      "valor": 17.63,
       "estado": "neutral",
-      "nota": "Volatilidad moderada (17.39)"
+      "nota": "Volatilidad moderada (17.63)"
     },
     {
       "indicador": "SP500 vs MM200",
-      "valor": -1.06,
+      "valor": -0.73,
       "estado": "precaucion",
-      "nota": "SP500 bajo MM200 (-1.06%)"
+      "nota": "SP500 bajo MM200 (-0.73%)"
     },
     {
       "indicador": "Eurostoxx vs MM200",
-      "valor": -0.28,
-      "estado": "precaucion",
-      "nota": "Eurostoxx bajo MM200 (-0.28%)"
+      "valor": 0.34,
+      "estado": "neutral",
+      "nota": "Eurostoxx sobre MM200 (+0.34%)"
     },
     {
       "indicador": "Curva 10Y-2Y",
@@ -41,43 +41,43 @@
     {
       "indicador": "Petroleo WTI",
       "valor": 81.25,
-      "estado": "neutral",
-      "nota": "WTI estable (10.98% en 6M)"
+      "estado": "precaucion",
+      "nota": "WTI +15.51% en 6M — atencion a inflacion costes"
     },
     {
       "indicador": "Oro",
-      "valor": 3677.8999,
+      "valor": 3644.6001,
       "estado": "favorable",
-      "nota": "Oro cayendo (-15.96% en 3M) — apetito por riesgo"
+      "nota": "Oro cayendo (-15.61% en 3M) — apetito por riesgo"
     },
     {
       "indicador": "Cobre",
-      "valor": 5.383,
+      "valor": 5.4755,
       "estado": "riesgo",
-      "nota": "Cobre -20.36% (3M) — contraccion economica anticipada"
+      "nota": "Cobre -18.01% (3M) — contraccion economica anticipada"
     }
   ],
   "datos": {
-    "vix": 17.39,
-    "sp500": 7301.3301,
-    "sp500_ma200": 7379.4145,
-    "sp500_vs_ma200": -1.06,
-    "sp500_mom6m": -0.87,
-    "eurostoxx": 6120.5898,
-    "eurostoxx_ma200": 6137.7851,
-    "eurostoxx_vs_ma200": -0.28,
-    "eurostoxx_mom6m": -1.62,
+    "vix": 17.63,
+    "sp500": 7328.1802,
+    "sp500_ma200": 7382.3553,
+    "sp500_vs_ma200": -0.73,
+    "sp500_mom6m": -0.41,
+    "eurostoxx": 6161.0698,
+    "eurostoxx_ma200": 6140.1644,
+    "eurostoxx_vs_ma200": 0.34,
+    "eurostoxx_mom6m": -1.13,
     "t10y": 0.5,
     "t2y": 0.43,
     "curva_10y_2y": 0.07,
     "wti": 81.25,
-    "wti_mom3m": -14.1,
-    "wti_mom6m": 10.98,
-    "oro": 3677.8999,
-    "oro_mom3m": -15.96,
-    "oro_mom6m": -11.36,
-    "cobre": 5.383,
-    "cobre_mom3m": -20.36,
-    "cobre_mom6m": -12.34
+    "wti_mom3m": -11.84,
+    "wti_mom6m": 15.51,
+    "oro": 3644.6001,
+    "oro_mom3m": -15.61,
+    "oro_mom6m": -9.09,
+    "cobre": 5.4755,
+    "cobre_mom3m": -18.01,
+    "cobre_mom6m": -7.87
   }
 }
